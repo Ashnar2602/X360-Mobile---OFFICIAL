@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "highestVersionCode": 60611658,
+  "highestVersionCode": 60711916,
   "releases": [
     {
-      "version": "0.6.6+1c45825e5.11658",
-      "versionCode": 60611658,
+      "version": "0.6.7+f394f5d94.11916",
+      "versionCode": 60711916,
       "channel": "public",
       "channelSequence": 0,
       "maintenanceKind": "none",
       "maintenanceSequence": 0,
-      "publicationSequence": 11658,
+      "publicationSequence": 11916,
       "prerelease": false,
       "mandatory": false,
       "security": false,
@@ -18,13 +18,13 @@
       "rolloutPercentage": 100,
       "minSourceVersionCode": 0,
       "maxSourceVersionCode": 0,
-      "pageUrl": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/tag/v0.6.6%2B1c45825e5.11658",
-      "notes": "# X360 Mobile 0.6.6\n\n- Integrated Xenia Edge upstream through November 20, 2026. This brings updates across CPU and system emulation, graphics, audio and game content handling while preserving X360 Mobile's Android features and existing fixes.\n- Improved handling of game updates and Android storage access. Updated the in-game interface and input handling.\n- Continued work on reducing shader-related pauses at the beginning of **Fable II**. New scenes can still pause while shaders are prepared.\n\nFocused checks on Odin 2 covered gameplay in **GTA IV**, **Forza Horizon 2** and **Fable II**, as well as pause, resume and shutdown in **Assassin's Creed**. Results can vary across titles, devices and drivers.\n\nTV mode, synced player profiles and picture-in-picture remain experimental. You can install this release over your current version.\n\n",
-      "publishedAt": "2026-11-20T11:29:21.930597+00:00",
+      "pageUrl": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/tag/v0.6.7%2Bf394f5d94.11916",
+      "notes": "# X360 Mobile 0.6.7\n\n## New features\n\n- **In-app cheats.** A new Cheats entry in the pause menu lists the cheats available for the current game. Cheats turn on and off during play; other game patches apply from the next launch. A community patch catalog is installed automatically for the games in your library, and you can load your own patch files from the library or from the game's Patch page. When cheats are used, achievements from that session are not sent to the site, and online sessions don't apply them.\n- **Touch mode for the interface.** An optional mode in which a single tap acts everywhere in the app, including the in-game menus. You can pick it on the welcome page or in the appearance settings. The default select-then-confirm navigation and controller navigation are unchanged.\n- **ERETICA mode.** Optional PlayStation-style button glyphs and names throughout the interface and on the touch controls.\n- **Full-screen Xbox keyboard.** The on-screen keyboard now covers the whole display, in game too, with a QWERTY layout option that is remembered. In touch mode you can choose the system keyboard instead.\n- **Live Internet (experimental, opt-in).** A new online layer for finding and joining sessions over the internet. It adds rooms, presence and online player counts in the library, invites between games and through Discord, and network quick settings.\n\n## Compatibility and rendering\n\n- Integrated Xenia Edge upstream through early December 2026. The update covers CPU, kernel, memory, audio, game containers and graphics, including clipping, texture sampling, blending and resolve handling.\n- Initial support for GPUs that only offer Vulkan 1.1, with reduced capabilities.\n- Graphics fixes for:\n  - **Dragon Age: Origins**: character faces;\n  - **GTA V**: rain effects;\n  - **Forza Horizon**: geometry and video playback on some Adreno 7xx drivers;\n  - the **Blur** title screen on Adreno 650 with custom Turnip drivers.\n- Fixed GPU hangs that could stop games on Adreno 650 with recent Turnip drivers, observed in **Assassin's Creed**.\n- Fixed a shader compilation issue on some Mali GPUs in **GTA IV**.\n- Updated recommended per-game settings for **Forza Horizon**, **GTA IV**, **Dante's Inferno** and **GTA V**.\n\n## Performance\n\n- New rendering paths for Adreno 6xx devices such as Snapdragon 865 handhelds, plus further rendering and texture loading work that benefits all GPUs.\n- Faster CPU emulation in several common operations.\n- Fewer shader-related pauses: pipelines are prepared and reused more effectively, and the shader cache carries over across updates.\n- Reduced stalls when games read back rendered images.\n- Rotated displays can avoid an extra rotation step in the system compositor.\n\nGains depend on the game, the device and the driver. They are not guaranteed for every title.\n\n## Library and interface\n\n- Removing a folder from the library sources now also removes the games no other source covers. Your files and saves are kept.\n- All new interface text is available in English, Italian, German, French, Spanish and Brazilian Portuguese.\n\n## Notes\n\nFocused checks covered:\n\n- **GTA IV**, **Forza Horizon**, **Blur**, **Dante's Inferno** and **Afro Samurai** on Retroid Pocket Flip 2 and Odin 2;\n- **Assassin's Creed** on Retroid Pocket Flip 2;\n- **GTA V**, **Fable II** and **NFS The Run** on Odin 2 and Odin 3.\n\nResults can vary across titles, devices and drivers. Live Internet, TV mode, synced player profiles and picture-in-picture remain experimental. You can install this release over your current version.\n\n",
+      "publishedAt": "2026-12-11T19:15:50.582765+00:00",
       "apk": {
-        "url": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/download/v0.6.6%2B1c45825e5.11658/x360-mobile-0.6.6%2B1c45825e5.11658.apk",
-        "size": 51063020,
-        "sha256": "212a704f515b0ccac147b8c5601eca9608782be996251c254696b3af1f9dcdb2"
+        "url": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/download/v0.6.7%2Bf394f5d94.11916/x360-mobile-0.6.7%2Bf394f5d94.11916.apk",
+        "size": 53460078,
+        "sha256": "c48eb96a14859edd9fcb8e6389e729d1dc4a5939d7065bc5a7b78bc8a2629cc7"
       }
     }
   ]
