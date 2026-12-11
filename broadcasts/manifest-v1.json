@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 7,
-  "catalogUrl": "https://raw.githubusercontent.com/Ashnar2602/X360-Mobile---OFFICIAL/main/broadcasts/catalogs/catalog-r000007.json",
-  "catalogSha256": "e0d5a1b61d284a5cc8c84eebd1dabb12b6291495065b6fa8ee1e54d54c9c1cbc",
-  "catalogSize": 2912,
+  "revision": 8,
+  "catalogUrl": "https://raw.githubusercontent.com/Ashnar2602/X360-Mobile---OFFICIAL/main/broadcasts/catalogs/catalog-r000008.json",
+  "catalogSha256": "517a798c797f7dea5ec92fc99ee1b045989ca3a85257eb40fb85e63046ea658e",
+  "catalogSize": 88,
   "keyId": "x360-broadcast-p256-2026-01",
-  "signature": "MEUCIQDuoqzcmWqR/B0tcekKQVzXgqZblDzTq/xV6FMQJw3/OQIgMUKzTZkp0TUPjoMmnVCekamzKowVKEJsAvn/0vgnwBE="
+  "signature": "MEUCIQD74NmB5TPaAPenI+BgLQ4DpdIoB0Np0Y8tHyMuirzNMAIgW/ymqd+0pUWBJprMNVJmc1kpmgUOjM1fiBHlgJytEus="
 }
