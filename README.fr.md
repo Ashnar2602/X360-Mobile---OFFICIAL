@@ -90,6 +90,12 @@ Consultez le [site de compatibilité](https://www.x360mobile.com) pour les
 résultats actuels. Les pourcentages fixes d'anciennes annonces ne sont pas
 fiables : les résultats évoluent avec l'application, les pilotes et le matériel.
 
+Si vous choisissez Turnip et que X360 Mobile affiche toujours le pilote système,
+précisez-le dans votre signalement et indiquez la version de Turnip. Si vous
+utilisez déjà [Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/fr.md) en mode
+**Avancé**, vous pouvez consigner le résultat pour ce ZIP dans
+**Mes pilotes → Noter un test**.
+
 Avant d'ouvrir un [ticket](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/issues),
 recherchez les rapports existants et indiquez la version de l'app, le jeu et son
 Title ID, l'appareil, le SoC/GPU, Android, le pilote Vulkan, le format et les
