@@ -103,6 +103,11 @@ Use the [compatibility website](https://www.x360mobile.com) for current title
 results. Do not rely on fixed compatibility percentages in old announcements:
 results evolve with app versions, drivers and hardware.
 
+If you select Turnip but X360 Mobile still shows the system driver, mention
+both in your report and include the Turnip version. If you already use
+[Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/en.md) in **Advanced** mode,
+you can record what happened for that ZIP under **My drivers → Log a test**.
+
 Before opening an [issue](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/issues),
 search existing reports and include the app version, game and Title ID, device,
 SoC/GPU, Android version, selected Vulkan driver, game format and a concise

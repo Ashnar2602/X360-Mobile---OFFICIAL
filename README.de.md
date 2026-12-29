@@ -89,6 +89,12 @@ Aktuelle Ergebnisse finden Sie auf der [Kompatibilitätsseite](https://www.x360m
 Feste Prozentangaben aus älteren Mitteilungen sind nicht verlässlich, da sich
 Ergebnisse mit App-Version, Treiber und Hardware ändern.
 
+Wenn Sie Turnip auswählen und X360 Mobile weiterhin den Systemtreiber anzeigt,
+geben Sie das in Ihrer Meldung zusammen mit der Turnip-Version an. Falls Sie
+[Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/de.md) bereits im Modus
+**Erweitert** nutzen, können Sie das Ergebnis für die ZIP-Datei unter
+**Meine Treiber → Test erfassen** festhalten.
+
 Suchen Sie vor einer neuen [Issue](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/issues)
 nach vorhandenen Meldungen. Nennen Sie App-Version, Spiel und Title ID, Gerät,
 SoC/GPU, Android-Version, Vulkan-Treiber, Format und Reproduktionsschritte.
